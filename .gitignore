@@ -170,3 +170,6 @@ scraped
 wb_materials_md
 md/
 md.zip
+**/lfw/*
+**/cfp-dataset/*
+*.zip
